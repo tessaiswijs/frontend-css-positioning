@@ -1,3 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*
+oranje #DE6127, lichtgrijs #e8e8e8, donkergrijs #737373
+voor de bolletjes: #faa0c7, #272729, #928471 en #c2c2b4
+ */
+
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
 .product {
     /* "auto" aan de zijkanten zorgt ervoor dat het element in het midden komt te staan*/
     margin: 80px auto;
@@ -5,4 +22,90 @@
     width: 350px;
 }
 
-/* - Vul dit document aan met jouw eigen css! - */
+.product_images{
+    position: relative;
+}
+
+.hart_icon{
+    position: absolute;
+    bottom: 15px;
+    right: 10px;
+    width: 16px;
+}
+
+.model_photo {
+    width: 100%;
+}
+
+.new_text{
+    font-size: 16px;
+    background-color: #e8e8e8;
+    color: #DE6127;
+    font-weight: 300;
+    text-transform: uppercase;
+    padding: 10px 30px;
+    transform: rotate(-90deg);
+    position: absolute;
+    top: 60px;
+    left: -70px;
+}
+
+.product_info{
+    color: #737373;
+    font-size: 12px;
+}
+
+.product_title {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.product_colors{
+}
+
+.color_icon_pink{
+    background-color: #faa0c7;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 2px;
+}
+
+.color_icon_black{
+    background-color: #272729;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 2px;
+}
+
+.color_icon_darkgrey{
+    background-color: #928471;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 2px;
+
+}
+
+.color_icon_lightgrey{
+    background-color: #c2c2b4;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 2px;
+}
+
